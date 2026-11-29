@@ -1,6 +1,6 @@
 ! Title: ad-dns-rules 合并白名单（@@ 例外，可订阅到普通过滤器槽位）
-! Rules: 6568
-! Generated: 2026-11-28 23:32:18 UTC
+! Rules: 6569
+! Generated: 2026-11-29 23:55:00 UTC
 ! Repo: https://github.com/50521136/ad-dns-rules
 !
 @@||0.client-channel.google.com^
@@ -317,6 +317,7 @@
 @@||aliyun.com^
 @@||aliyuncs.com^
 @@||allcdn.china.qiniu.qnydns.com^
+@@||alllaw.112.2o7.net^
 @@||allrecipes.com^
 @@||alphadomus.co.nz^
 @@||alps.51y5.net^

@@ -42,6 +42,7 @@ aa.tweakers.nl
 aan.amazon.com
 aapl-edge0.qtlcdn.com
 aax-fe.amazon.co.jp
+aax-us-iad.amazon.com
 ab.tweakers.nl
 about.gitlab.cn
 about.gitlab.com
@@ -159,6 +160,7 @@ alissl.ucdl.pp.uc.cn
 alist.wavee.cn
 alistgo.com
 allcdn.china.qiniu.qnydns.com
+alllaw.112.2o7.net
 alps.51y5.net
 alt1-mtalk.google.com
 alt2-mtalk.google.com
@@ -267,7 +269,6 @@ api.kwaizt.com
 api.live.bilibili.com
 api.magene.cn
 api.map.baidu.com
-api.megvii.com
 api.meituan.com
 api.micloud.xiaomi.net
 api.miui.security.xiaomi.com
@@ -1421,7 +1422,6 @@ hub5emu.sandai.net
 hub5idx.v6.shub.sandai.net
 hub5pn.wap.sandai.net
 hudong.alicdn.com
-hugedomains.com
 huluxia.com
 hycdn.cn.codm.qq.com
 i.dell.com
@@ -1819,7 +1819,6 @@ logincdn.msauth.net
 lp.pinduoduo.com
 lpcdn.pinduoduo.com
 luna-dict-community.nosdn.127.net
-lvbet.pl
 lx.meituan.net
 m-api.uc.cn
 m.163.com
@@ -2032,7 +2031,6 @@ mobilist.kuwo.cn
 modfile.mcmod.cn
 modrinth.com
 modyolo.com
-moengage.com
 moggy-image-1251316161.file.myqcloud.com
 mon.isnssdk.com
 mon.snssdk.com
@@ -2434,8 +2432,6 @@ pics.hentai.name
 pics.porndroids.com
 pifa.pinduoduo.com
 pings.conviva.com
-pinnacle.com
-pinnaclesports.com
 pinterest.com
 pitaya.bytedance.com
 piwik.org
@@ -2480,7 +2476,6 @@ postmediamontrealgazette2.files.wordpress.com
 pp.myapp.com
 pr.comet.yahoo.com
 preview-jupiter.sys.miui.com
-privacy-center.org
 privatehomeclips.com
 prod-chat-kimi-tos.moonshot.cn
 prod.impartner.live
@@ -2820,7 +2815,6 @@ smtp.focusgroupresearch.com
 snap.licdn.com
 snowflake.qq.com
 snowplow.swm.digital
-snrcdn.net
 sns-avatar-qc.xhscdn.com
 sns.m.taobao.com
 snzypic.com
@@ -3208,7 +3202,6 @@ uranus.jd.com
 urbanairship.com
 uri6.com
 url.163.com
-url8807.global.passport.xiaomi.com
 urswebzj.nosdn.127.net
 us-v10.events.data.microsoft.com
 used.ca
