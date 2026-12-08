@@ -2588,6 +2588,7 @@ redefine2.hit.stat24.com
 redir.ownpage.fr
 redir.tradedoubler.com
 redirect.appmetrica.yandex.com
+redirect.disqus.com
 redirectingat.com
 redirector.gvt1.com
 ref.rbauction.com
@@ -2615,7 +2616,6 @@ res.126.net
 res.ads.nicovideo.jp
 res.app.coc.10086.cn
 res.cloudinary.com
-res.duobaobuyu.net
 res.hc-cdn.com
 res.mall.10010.cn
 res.mi.baidu.com
@@ -3631,7 +3631,6 @@ x1.c.lencr.org
 x19.update.netease.com
 x2.ifengimg.com
 x6img.com
-xapi.yi1228.com
 xbk.189.cn
 xc.gdt.qq.com
 xdcs-collector.ximalaya.com
@@ -3708,4 +3707,3 @@ zodgame.xyz
 zplan.gtimg.cn
 ztgame.com
 zuche.com
-zuchecdn.com

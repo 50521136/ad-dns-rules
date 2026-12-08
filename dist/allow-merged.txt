@@ -1,6 +1,6 @@
 ! Title: ad-dns-rules 合并白名单（@@ 例外，可订阅到普通过滤器槽位）
-! Rules: 6569
-! Generated: 2026-12-07 00:02:31 UTC
+! Rules: 6570
+! Generated: 2026-12-08 06:03:29 UTC
 ! Repo: https://github.com/50521136/ad-dns-rules
 !
 @@||0.client-channel.google.com^
@@ -4661,6 +4661,7 @@
 @@||redir.ownpage.fr^
 @@||redir.tradedoubler.com^
 @@||redirect.appmetrica.yandex.com^
+@@||redirect.disqus.com^
 @@||redirectingat.com^
 @@||redirectinteractionact-vod.kwd.inkuai.com^
 @@||redirectme.net^
