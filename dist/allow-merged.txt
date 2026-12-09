@@ -1,6 +1,6 @@
 ! Title: ad-dns-rules 合并白名单（@@ 例外，可订阅到普通过滤器槽位）
-! Rules: 6570
-! Generated: 2026-12-08 06:03:29 UTC
+! Rules: 6571
+! Generated: 2026-12-09 03:33:02 UTC
 ! Repo: https://github.com/50521136/ad-dns-rules
 !
 @@||0.client-channel.google.com^
@@ -5580,6 +5580,7 @@
 @@||torimochi.line-apps.com^
 @@||torproject.org^
 @@||tot.hoyoverse.com^
+@@||tourism.visitorlando.com^
 @@||tousu.sina.cn^
 @@||tousu.sina.com.cn^
 @@||tp-pay.snssdk.com^
