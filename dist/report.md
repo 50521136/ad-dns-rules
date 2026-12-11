@@ -7,8 +7,8 @@
 |---|---|---|---|---|---|---|---|---|
 | block | 217heidai | 241917 | 241906 | 0 | 0 | 241879 | 0 | 1 |
 | block | 234 | 13177 | 12969 | 0 | 0 | 12968 | 162 | 37 |
-| block | menghui | 363978 | 363361 | 78 | 0 | 363375 | 400 | 134 |
-| block | 扶风 | 32568 | 20776 | 9843 | 0 | 23954 | 840 | 538 |
+| block | menghui | 364467 | 363858 | 68 | 0 | 363872 | 400 | 136 |
+| block | 扶风 | 32644 | 20836 | 9843 | 0 | 24013 | 855 | 539 |
 | block | 海哥 | 7391 | 7369 | 0 | 0 | 7369 | 1 | 3 |
 | block | 暗雅日记 | 415 | 385 | 0 | 0 | 385 | 25 | 1 |
 | block | 自建 | 352 | 94 | 0 | 0 | 94 | 0 | 0 |
@@ -20,11 +20,11 @@
 
 ## 结果
 
-- 黑名单输出：**401397** 条
+- 黑名单输出：**402047** 条
 - 白名单输出：**6571** 条（已统一 `@@||domain^` 语法）
 - 自建黑名单域名：**94** 个
 - 因自建黑名单优先而剔除的放行条目：**16** 条
-- 同域既拦又放（保留放行侧）：**3710** 条
+- 同域既拦又放（保留放行侧）：**3712** 条
 
 ## 解析备注
 
@@ -32,9 +32,9 @@
 - `block/234` 有 162 条含通配符/正则的规则被跳过，样例：`||*.texcn.cn^`, `||*.atvtkf.com^`, `||*.4393.cc^`, `||madou*.tv^`
 - `block/234` 有 37 条无法解析被丢弃，样例：`||xchcmmtn2z^`, `||cpcn2_2nd.bensiea.com^`, `||dlcdn996^`, `||bll5.com^-`
 - `block/menghui` 有 400 条含通配符/正则的规则被跳过，样例：`/193.200.64.24:/`, `analytics-*.aasaam.com`, `||*-datareceiver.aki-game.net^`, `||*-default-cn.rum.aliyuncs.com^`
-- `block/menghui` 有 134 条无法解析被丢弃，样例：`255.255.255.255 broadcasthost`, `charlestownwyllie.oaklawnnonantum.co`, `dlsdk.appsflyer.com^`, `dlsdk.appsflyersdk.com^`
-- `block/扶风` 有 840 条含通配符/正则的规则被跳过，样例：`||at*.doubanio.com^`, `||163487*.qmgmw.com^`, `||bjkedv*.xyz^`, `||gtlpa*.com^`
-- `block/扶风` 有 538 条无法解析被丢弃，样例：`.xyz/$domain=pan.huang1111.cn`, `||172.247.208.87/js/head.js`, `||qishula.com/css/ding.js`, `||aiqu2727.com/da/`
+- `block/menghui` 有 136 条无法解析被丢弃，样例：`255.255.255.255 broadcasthost`, `charlestownwyllie.oaklawnnonantum.co`, `dlsdk.appsflyer.com^`, `dlsdk.appsflyersdk.com^`
+- `block/扶风` 有 855 条含通配符/正则的规则被跳过，样例：`||at*.doubanio.com^`, `||163487*.qmgmw.com^`, `||bjkedv*.xyz^`, `||gtlpa*.com^`
+- `block/扶风` 有 539 条无法解析被丢弃，样例：`.xyz/$domain=pan.huang1111.cn`, `||172.247.208.87/js/head.js`, `||qishula.com/css/ding.js`, `||aiqu2727.com/da/`
 - `block/海哥` 有 1 条含通配符/正则的规则被跳过，样例：`||*kpdz.com^`
 - `block/海哥` 有 3 条无法解析被丢弃，样例：`||aphone_pv_log.kltb.com.cn^`, `||cpcn2_2nd.bensiea.com^`, `||cpcn2_3rd.bensiea.com^`
 - `block/暗雅日记` 有 25 条含通配符/正则的规则被跳过，样例：`||ad*.idcyz.hb1.kwaidc.com^`, `||ads*-normal-hl.zijieapi.com^`, `||ads*-normal-lf.zijieapi.com^`, `||ads*-normal-lq.zijieapi.com^`
@@ -275,7 +275,7 @@
 
 ## 同域冲突
 
-共 3710 条：这些域名在合并黑名单里要拦、在合并白名单里要放，AGH 里例外优先，所以**实际不会拦**。
+共 3712 条：这些域名在合并黑名单里要拦、在合并白名单里要放，AGH 里例外优先，所以**实际不会拦**。
 
 想把其中某几个恢复拦截：把它们加进 `blacklist.txt`，下次跑流水线会自动剔除白名单侧对应条目。
 完整清单见 `dist/conflicts.txt`。
@@ -430,4 +430,4 @@
 - `aks.jdpay.com`
 - `alb-jjexm35p5nv4ven8gt.cn-shenzhen.alb.aliyuncsslb.com`
 - `ali-gamezone.static.yximgs.com`
-- …（还有 3560 条，见 conflicts.txt）
+- …（还有 3562 条，见 conflicts.txt）

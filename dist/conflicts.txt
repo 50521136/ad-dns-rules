@@ -2130,6 +2130,7 @@ next.itellyou.cn
 nexus.ensighten.com
 nexus.officeapps.live.com
 nexusrules.officeapps.live.com
+ngfts.lge.com
 nhentai.com
 nhentai.net
 nileapi.market.xiaomi.com
@@ -2666,6 +2667,7 @@ s.shopify.com
 s.ssl.qhres2.com
 s.thsi.cn
 s.youku.com
+s.youtube.com
 s.zkcdn.net
 s0.meituan.net
 s01.mifile.cn
