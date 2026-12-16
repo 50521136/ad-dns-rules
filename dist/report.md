@@ -7,9 +7,9 @@
 |---|---|---|---|---|---|---|---|---|
 | block | 217heidai | 241917 | 241906 | 0 | 0 | 241879 | 0 | 1 |
 | block | 234 | 13177 | 12969 | 0 | 0 | 12968 | 162 | 37 |
-| block | menghui | 370688 | 370050 | 68 | 0 | 370064 | 401 | 164 |
+| block | menghui | 370878 | 370230 | 78 | 0 | 370244 | 401 | 164 |
 | block | 扶风 | 32852 | 21042 | 9844 | 0 | 24215 | 855 | 539 |
-| block | 海哥 | 7391 | 7369 | 0 | 0 | 7369 | 1 | 3 |
+| block | 海哥 | 7346 | 7326 | 0 | 0 | 7325 | 2 | 4 |
 | block | 暗雅日记 | 415 | 385 | 0 | 0 | 385 | 25 | 1 |
 | block | 自建 | 352 | 94 | 0 | 0 | 94 | 0 | 0 |
 | allow | 234 | 6355 | 6101 | 0 | 0 | 6101 | 182 | 0 |
@@ -20,7 +20,7 @@
 
 ## 结果
 
-- 黑名单输出：**409620** 条
+- 黑名单输出：**409877** 条
 - 白名单输出：**6571** 条（已统一 `@@||domain^` 语法）
 - 自建黑名单域名：**94** 个
 - 因自建黑名单优先而剔除的放行条目：**16** 条
@@ -35,8 +35,8 @@
 - `block/menghui` 有 164 条无法解析被丢弃，样例：`255.255.255.255 broadcasthost`, `charlestownwyllie.oaklawnnonantum.co`, `dlsdk.appsflyer.com^`, `dlsdk.appsflyersdk.com^`
 - `block/扶风` 有 855 条含通配符/正则的规则被跳过，样例：`||at*.doubanio.com^`, `||163487*.qmgmw.com^`, `||bjkedv*.xyz^`, `||gtlpa*.com^`
 - `block/扶风` 有 539 条无法解析被丢弃，样例：`.xyz/$domain=pan.huang1111.cn`, `||172.247.208.87/js/head.js`, `||qishula.com/css/ding.js`, `||aiqu2727.com/da/`
-- `block/海哥` 有 1 条含通配符/正则的规则被跳过，样例：`||*kpdz.com^`
-- `block/海哥` 有 3 条无法解析被丢弃，样例：`||aphone_pv_log.kltb.com.cn^`, `||cpcn2_2nd.bensiea.com^`, `||cpcn2_3rd.bensiea.com^`
+- `block/海哥` 有 2 条含通配符/正则的规则被跳过，样例：`||jdyy*.me^`, `||*kpdz.com^`
+- `block/海哥` 有 4 条无法解析被丢弃，样例：`||group_7.cdn-cluster.com^`, `||aphone_pv_log.kltb.com.cn^`, `||cpcn2_2nd.bensiea.com^`, `||cpcn2_3rd.bensiea.com^`
 - `block/暗雅日记` 有 25 条含通配符/正则的规则被跳过，样例：`||ad*.idcyz.hb1.kwaidc.com^`, `||ads*-normal-hl.zijieapi.com^`, `||ads*-normal-lf.zijieapi.com^`, `||ads*-normal-lq.zijieapi.com^`
 - `block/暗雅日记` 有 1 条无法解析被丢弃，样例：`||api.zhihu.com/ad-style-service`
 - `allow/234` 有 182 条含通配符/正则的规则被跳过，样例：`@@||*.*.szbdyd.com^`, `@@||*.4399.com^`, `@@||*.5054399.com^`, `@@||*.7k7k.com^`
