@@ -3231,6 +3231,7 @@ v10.vortex-win.data.microsoft.com
 v11-fq-tts.fqnovelvod.com
 v16m-default.akamaized.net
 v2-lm.adukwai.com
+v2-tube.adukwai.com
 v2.gdt.qq.com
 v2.get.sogou.com
 v2.jinrishici.com
@@ -3243,6 +3244,7 @@ v3-novelapp.fqnovelvod.com
 v3-ppx.ixigua.com
 v3.gdt.qq.com
 v4-lm.adukwai.com
+v4-tube.adukwai.com
 v5-novelapp.fqnovelvod.com
 v6-fq-tts.fqnovelvod.com
 v6-gdvod.kwaicdn.com
