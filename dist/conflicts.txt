@@ -217,7 +217,6 @@ api-cn.cdo.heytapmobi.com
 api-cn.store.heytapmobi.com
 api-cn.theme.heytapmobi.com
 api-docs.deepseek.com
-api-e189.21cn.com
 api-edge.cognitive.microsofttranslator.com
 api-game.meizu.com
 api-ks.wtzw.com
@@ -226,7 +225,6 @@ api-pay.soulapp.cn
 api-pda.jdl.com
 api-play.amemv.com
 api-push.meizu.com
-api-sc.wtzw.com
 api-shoulei-ssl.xunlei.com
 api-unionid.meituan.com
 api.account.xiaomi.com
@@ -249,7 +247,6 @@ api.device.xiaomi.net
 api.docodoco.jp
 api.ds.163.com
 api.e.kuaishou.com
-api.euro.hismarttv.com
 api.extscreen.com
 api.flash.cn
 api.g.micloud.xiaomi.net
@@ -300,7 +297,6 @@ api.tv.sohu.com
 api.tw06.xlmc.sec.miui.com
 api.twitter.com
 api.union.vip.com
-api.us.hismarttv.com
 api.vc.bilibili.com
 api.video.xiaomi.com
 api.vip.miui.com
