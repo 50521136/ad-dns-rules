@@ -42,6 +42,7 @@ aa.tweakers.nl
 aan.amazon.com
 aapl-edge0.qtlcdn.com
 aax-fe.amazon.co.jp
+aax-us-iad.amazon.com
 ab.tweakers.nl
 about.gitlab.cn
 about.gitlab.com
@@ -117,6 +118,7 @@ ads.spotify.com
 ads.tdbank.com
 ads.twitter.com
 ads.vk.com
+ads.vk.ru
 ads.x.com
 adsmind.gdtimg.com
 adstats.tencentmusic.com
@@ -439,6 +441,7 @@ belgium.wolterskluwer.com
 bestgore.fun
 bi.medscape.com
 bidobido.xyz
+bifrost-api.hotstar.com
 big.bilibili.com
 bigota.d.miui.com
 bing.com
@@ -1076,6 +1079,7 @@ err.taobao.com
 error.fc2.com
 et.tidal.com
 etl-xlmc-ssl.sandai.net
+etl-xlmc-ssl.xunlei.com
 eu-mobile.events.data.microsoft.com
 eu-office.events.data.microsoft.com
 eum-orange-saas.instana.io
@@ -1258,6 +1262,7 @@ gist.github.com
 git-scm.com
 gitcode.com
 gitee.com
+github.blog
 github.com
 github.community
 github.dev
@@ -1393,6 +1398,7 @@ hot.browser.intl.miui.com
 hot.browser.miui.com
 hotel.17u.cn
 hotsoon.snssdk.com
+howsmyssl.com
 hr.163.com
 href.li
 hreport.meituan.com
@@ -2121,6 +2127,7 @@ next.itellyou.cn
 nexus.ensighten.com
 nexus.officeapps.live.com
 nexusrules.officeapps.live.com
+ngfts.lge.com
 nhentai.com
 nhentai.net
 nileapi.market.xiaomi.com
@@ -2568,6 +2575,7 @@ ravm.tv
 raw.githubusercontent.com
 rd.bizrate.com
 rdelivery.qq.com
+reactandshare.com
 reader.browser.miui.com
 reading.snssdk.com
 readstatic.zhulang.com
@@ -2636,6 +2644,7 @@ rs.xmeye.net
 rt-m.kugou.com
 rt.rtoaster.jp
 rtbapi.douyucdn.cn
+rtoaster.jp
 ru.register.xmpush.global.xiaomi.com
 rule.tencent.com
 s-bid.rmp.rakuten.com
@@ -2655,6 +2664,7 @@ s.shopify.com
 s.ssl.qhres2.com
 s.thsi.cn
 s.youku.com
+s.youtube.com
 s.zkcdn.net
 s0.meituan.net
 s01.mifile.cn
@@ -3018,6 +3028,7 @@ tbv.sb-cd.com
 tcbox.baidu.com
 tdsdk.xdrig.com
 te.technical-service.net
+team-rec.jp
 teams.live.com
 technical-service.net
 test.nextdns.io
@@ -3349,6 +3360,7 @@ webstatic.hoyoverse.com
 webstatic.nero.com
 webtoonscan.com
 webtor.io
+webwebfenxi.189.cn
 webzjcaptcha.reg.163.com
 weibo.com
 weidian.com

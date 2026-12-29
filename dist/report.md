@@ -7,8 +7,8 @@
 |---|---|---|---|---|---|---|---|---|
 | block | 217heidai | 241917 | 241906 | 0 | 0 | 241879 | 0 | 1 |
 | block | 234 | 13177 | 12969 | 0 | 0 | 12968 | 162 | 37 |
-| block | menghui | 296148 | 295507 | 39 | 0 | 295526 | 397 | 200 |
-| block | 扶风 | 33101 | 21292 | 9844 | 0 | 24434 | 854 | 539 |
+| block | menghui | 371561 | 370875 | 78 | 0 | 370888 | 400 | 203 |
+| block | 扶风 | 33987 | 22178 | 9844 | 0 | 24758 | 854 | 539 |
 | block | 海哥 | 7558 | 7530 | 0 | 0 | 7528 | 9 | 4 |
 | block | 暗雅日记 | 415 | 385 | 0 | 0 | 385 | 25 | 1 |
 | block | 自建 | 352 | 94 | 0 | 0 | 94 | 0 | 0 |
@@ -20,19 +20,19 @@
 
 ## 结果
 
-- 黑名单输出：**397112** 条
+- 黑名单输出：**411664** 条
 - 白名单输出：**6571** 条（已统一 `@@||domain^` 语法）
 - 自建黑名单域名：**94** 个
 - 因自建黑名单优先而剔除的放行条目：**16** 条
-- 同域既拦又放（保留放行侧）：**3699** 条
+- 同域既拦又放（保留放行侧）：**3711** 条
 
 ## 解析备注
 
 - `block/217heidai` 有 1 条无法解析被丢弃，样例：`||fb_servpub-a.akamaihd.net^`
 - `block/234` 有 162 条含通配符/正则的规则被跳过，样例：`||*.texcn.cn^`, `||*.atvtkf.com^`, `||*.4393.cc^`, `||madou*.tv^`
 - `block/234` 有 37 条无法解析被丢弃，样例：`||xchcmmtn2z^`, `||cpcn2_2nd.bensiea.com^`, `||dlcdn996^`, `||bll5.com^-`
-- `block/menghui` 有 397 条含通配符/正则的规则被跳过，样例：`/193.200.64.24:/`, `analytics-*.aasaam.com`, `||*-datareceiver.aki-game.net^`, `||*-default-cn.rum.aliyuncs.com^`
-- `block/menghui` 有 200 条无法解析被丢弃，样例：`255.255.255.255 broadcasthost`, `charlestownwyllie.oaklawnnonantum.co`, `dlsdk.appsflyer.com^`, `dlsdk.appsflyersdk.com^`
+- `block/menghui` 有 400 条含通配符/正则的规则被跳过，样例：`/193.200.64.24:/`, `analytics-*.aasaam.com`, `||*-datareceiver.aki-game.net^`, `||*-default-cn.rum.aliyuncs.com^`
+- `block/menghui` 有 203 条无法解析被丢弃，样例：`255.255.255.255 broadcasthost`, `charlestownwyllie.oaklawnnonantum.co`, `dlsdk.appsflyer.com^`, `dlsdk.appsflyersdk.com^`
 - `block/扶风` 有 854 条含通配符/正则的规则被跳过，样例：`||at*.doubanio.com^`, `||163487*.qmgmw.com^`, `||bjkedv*.xyz^`, `||gtlpa*.com^`
 - `block/扶风` 有 539 条无法解析被丢弃，样例：`.xyz/$domain=pan.huang1111.cn`, `||172.247.208.87/js/head.js`, `||qishula.com/css/ding.js`, `||aiqu2727.com/da/`
 - `block/海哥` 有 9 条含通配符/正则的规则被跳过，样例：`||*.top.cname.byteshieldcdn.com^`, `||*.top.fastliii.com^`, `||all.a6.*.com.a1.initmm.com^`, `||all.*.awytwy.com.a1.initpp.com^`
@@ -275,7 +275,7 @@
 
 ## 同域冲突
 
-共 3699 条：这些域名在合并黑名单里要拦、在合并白名单里要放，AGH 里例外优先，所以**实际不会拦**。
+共 3711 条：这些域名在合并黑名单里要拦、在合并白名单里要放，AGH 里例外优先，所以**实际不会拦**。
 
 想把其中某几个恢复拦截：把它们加进 `blacklist.txt`，下次跑流水线会自动剔除白名单侧对应条目。
 完整清单见 `dist/conflicts.txt`。
@@ -324,6 +324,7 @@
 - `aan.amazon.com`
 - `aapl-edge0.qtlcdn.com`
 - `aax-fe.amazon.co.jp`
+- `aax-us-iad.amazon.com`
 - `ab.tweakers.nl`
 - `about.gitlab.cn`
 - `about.gitlab.com`
@@ -399,6 +400,7 @@
 - `ads.tdbank.com`
 - `ads.twitter.com`
 - `ads.vk.com`
+- `ads.vk.ru`
 - `ads.x.com`
 - `adsmind.gdtimg.com`
 - `adstats.tencentmusic.com`
@@ -428,6 +430,4 @@
 - `aks.jdpay.com`
 - `alb-jjexm35p5nv4ven8gt.cn-shenzhen.alb.aliyuncsslb.com`
 - `ali-gamezone.static.yximgs.com`
-- `ali-ky.static.yximgs.com`
-- `ali-stats.jpush.cn`
-- …（还有 3549 条，见 conflicts.txt）
+- …（还有 3561 条，见 conflicts.txt）
