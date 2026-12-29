@@ -160,7 +160,6 @@ alissl.ucdl.pp.uc.cn
 alist.wavee.cn
 alistgo.com
 allcdn.china.qiniu.qnydns.com
-alllaw.112.2o7.net
 alps.51y5.net
 alt1-mtalk.google.com
 alt2-mtalk.google.com
