@@ -7,9 +7,9 @@
 |---|---|---|---|---|---|---|---|---|
 | block | 217heidai | 241917 | 241906 | 0 | 0 | 241879 | 0 | 1 |
 | block | 234 | 13177 | 12969 | 0 | 0 | 12968 | 162 | 37 |
-| block | menghui | 371488 | 370801 | 78 | 0 | 370814 | 401 | 203 |
-| block | 扶风 | 34000 | 22191 | 9844 | 0 | 24771 | 854 | 539 |
-| block | 海哥 | 7558 | 7530 | 0 | 0 | 7528 | 9 | 4 |
+| block | menghui | 371677 | 370991 | 77 | 0 | 371004 | 401 | 203 |
+| block | 扶风 | 34001 | 22191 | 9844 | 0 | 24771 | 854 | 540 |
+| block | 海哥 | 7559 | 7532 | 0 | 0 | 7530 | 9 | 4 |
 | block | 暗雅日记 | 415 | 385 | 0 | 0 | 385 | 25 | 1 |
 | block | 自建 | 352 | 94 | 0 | 0 | 94 | 0 | 0 |
 | allow | 234 | 6355 | 6101 | 0 | 0 | 6101 | 182 | 0 |
@@ -20,7 +20,7 @@
 
 ## 结果
 
-- 黑名单输出：**411666** 条
+- 黑名单输出：**411888** 条
 - 白名单输出：**6570** 条（已统一 `@@||domain^` 语法）
 - 自建黑名单域名：**94** 个
 - 因自建黑名单优先而剔除的放行条目：**16** 条
@@ -34,7 +34,7 @@
 - `block/menghui` 有 401 条含通配符/正则的规则被跳过，样例：`/193.200.64.24:/`, `analytics-*.aasaam.com`, `||*-datareceiver.aki-game.net^`, `||*-default-cn.rum.aliyuncs.com^`
 - `block/menghui` 有 203 条无法解析被丢弃，样例：`255.255.255.255 broadcasthost`, `charlestownwyllie.oaklawnnonantum.co`, `dlsdk.appsflyer.com^`, `dlsdk.appsflyersdk.com^`
 - `block/扶风` 有 854 条含通配符/正则的规则被跳过，样例：`||at*.doubanio.com^`, `||163487*.qmgmw.com^`, `||bjkedv*.xyz^`, `||gtlpa*.com^`
-- `block/扶风` 有 539 条无法解析被丢弃，样例：`.xyz/$domain=pan.huang1111.cn`, `||172.247.208.87/js/head.js`, `||qishula.com/css/ding.js`, `||aiqu2727.com/da/`
+- `block/扶风` 有 540 条无法解析被丢弃，样例：`.xyz/$domain=pan.huang1111.cn`, `||172.247.208.87/js/head.js`, `||qishula.com/css/ding.js`, `||aiqu2727.com/da/`
 - `block/海哥` 有 9 条含通配符/正则的规则被跳过，样例：`||*.top.cname.byteshieldcdn.com^`, `||*.top.fastliii.com^`, `||all.a6.*.com.a1.initmm.com^`, `||all.*.awytwy.com.a1.initpp.com^`
 - `block/海哥` 有 4 条无法解析被丢弃，样例：`||group_7.cdn-cluster.com^`, `||aphone_pv_log.kltb.com.cn^`, `||cpcn2_2nd.bensiea.com^`, `||cpcn2_3rd.bensiea.com^`
 - `block/暗雅日记` 有 25 条含通配符/正则的规则被跳过，样例：`||ad*.idcyz.hb1.kwaidc.com^`, `||ads*-normal-hl.zijieapi.com^`, `||ads*-normal-lf.zijieapi.com^`, `||ads*-normal-lq.zijieapi.com^`
